@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Optimization -->
+    <title>
+      Suraj Dry Fruits | Premium Quality Nuts, Berries & Healthy Snacks
+    </title>
+    <meta
+      name="description"
+      content="Discover premium quality dry fruits, nuts, and healthy snacks at Suraj Dry Fruits. Freshness, purity, and nutrition delivered to your doorstep."
+    />
+
+    <!-- External Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Shared Premium CSS Style -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="dark-theme">
+    <!-- Unified Navigation Bar -->
+    <nav class="navbar" id="main-navbar">
+      <a href="index.html" class="logo" id="nav-logo">
+        <i class="fa-solid fa-seedling"></i> Suraj <span>Dry Fruits</span>
+      </a>
+
+      <button
+        class="hamburger"
+        id="hamburger-btn"
+        aria-label="Toggle Navigation"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu-list">
+        <li>
+          <a href="Home.html" class="nav-link active" id="nav-link-home"
+            >Home</a
+          >
+        </li>
+        <li>
+          <a href="products.html" class="nav-link" id="nav-link-products"
+            >Products</a
+          >
+        </li>
+        <li>
+          <a href="about.html" class="nav-link" id="nav-link-about">About Us</a>
+        </li>
+        <li>
+          <a href="contact.html" class="nav-link" id="nav-link-contact"
+            >Contact</a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero hero-home">
+      <div class="hero-content">
+        <h1>Suraj Dry Fruits</h1>
+        <p>
+          Premium Quality Dry Fruits, Nuts & Healthy Snacks delivered with
+          freshness, purity, and love.
+        </p>
+      </div>
+    </header>
+
+    <!-- Footer -->
+    <footer id="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Suraj Dry Fruits</h3>
+          <p>
+            We provide fresh and premium quality dry fruits, collected from the
+            finest farms and packed hygienically to serve your health and
+            lifestyle.
+          </p>
+          <div class="footer-socials">
+            <a
+              href="https://www.facebook.com/p/Suraj-trading-company-STC-100067032406962/"
+              class="footer-social-link"
+              id="social-fb"
+              aria-label="Facebook"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/suraj_premium/"
+              class="footer-social-link"
+              id="social-ig"
+              aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a
+              href="https://magicpin.in/Pune/Erandwane/Grocery/Suraj-Dryfruits/store/a5bac?srsltid=AfmBOooDrGfs8vr0byE3IV4o5CXH_IVjbEwVTNM9eucmzn2lXMOO5XRp"
+              class="footer-social-link"
+              id="social-tw"
+              aria-label="Twitter"
+              ><i class="fa-brands fa-twitter"></i
+            ></a>
+            <a
+              href="https://www.youtube.com/@SurajShivamdryfood"
+              class="footer-social-link"
+              id="social-yt"
+              aria-label="YouTube"
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html" id="foot-link-home">Home</a></li>
+            <li>
+              <a href="products.html" id="foot-link-products">Our Products</a>
+            </li>
+            <li>
+              <a href="about.html" id="foot-link-about">About Benefits</a>
+            </li>
+            <li>
+              <a href="contact.html" id="foot-link-contact">Get in Touch</a>
+            </li>
+            <li>
+              <a href="Payment.html" id="foot-link-Payment">Get in Touch</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact Info</h4>
+          <ul>
+            <li>
+              <span style="color: #ccc"
+                ><i class="fa-solid fa-location-dot"></i> Dahisar East near
+                railway station, Mumbai</span
+              >
+            </li>
+            <li>
+              <span style="color: #ccc"
+                ><i class="fa-solid fa-phone"></i> +91 7558698863</span
+              >
+            </li>
+            <li>
+              <span style="color: #ccc"
+                ><i class="fa-solid fa-envelope"></i>
+                surajgupta14039@gmail.com</span
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <strong>
+          <font color="white">
+            <p>&copy; 2026 Suraj Dry Fruits. All Rights Reserved.</p>
+          </font>
+        </strong>
+      </div>
+    </footer>
+
+    <!-- Interactive Navigation Logic -->
+    <script>
+      const hamburger = document.getElementById("hamburger-btn");
+      const navMenu = document.getElementById("nav-menu-list");
+      const navbar = document.getElementById("main-navbar");
+
+      hamburger.addEventListener("click", () => {
+        hamburger.classList.toggle("active");
+        navMenu.classList.toggle("active");
+      });
+
+      // Sticky Navbar on scroll
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 50) {
+          navbar.classList.add("scrolled");
+        } else {
+          navbar.classList.remove("scrolled");
+        }
+      });
+    </script>
+  </body>
+</html>

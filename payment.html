@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dry Fruits Payment</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #f8f5ef;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+
+      .container {
+        width: 90%;
+        max-width: 900px;
+        background: #fff;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+        overflow: hidden;
+      }
+
+      .header {
+        background: #8b5a2b;
+        color: white;
+        text-align: center;
+        padding: 20px;
+      }
+
+      .payment-section {
+        display: flex;
+        flex-wrap: wrap;
+      }
+
+      .form-box {
+        flex: 1;
+        min-width: 300px;
+        padding: 30px;
+      }
+
+      .summary-box {
+        flex: 1;
+        min-width: 300px;
+        background: #f4f4f4;
+        padding: 30px;
+      }
+
+      h2 {
+        margin-bottom: 20px;
+        color: #8b5a2b;
+      }
+
+      .input-group {
+        margin-bottom: 15px;
+      }
+
+      .input-group label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+      }
+
+      .input-group input {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+      }
+
+      .order-item {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 10px;
+      }
+
+      .total {
+        font-size: 22px;
+        font-weight: bold;
+        color: #8b5a2b;
+        margin-top: 15px;
+      }
+
+      .btn {
+        width: 100%;
+        padding: 14px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+        margin-top: 10px;
+      }
+
+      .pay-btn {
+        background: #28a745;
+        color: white;
+      }
+
+      .pay-btn:hover {
+        background: #218838;
+      }
+
+      .back-btn {
+        background: #dc3545;
+        color: white;
+        text-decoration: none;
+        display: block;
+        text-align: center;
+      }
+
+      .back-btn:hover {
+        background: #c82333;
+      }
+
+      .success {
+        display: none;
+        text-align: center;
+        color: green;
+        font-size: 18px;
+        margin-top: 15px;
+        font-weight: bold;
+      }
+
+      @media (max-width: 768px) {
+        .payment-section {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>🥜 Dry Fruits Payment</h1>
+        <p>Secure Checkout Page</p>
+      </div>
+
+      <div class="payment-section">
+        <div class="form-box">
+          <h2>Customer Details</h2>
+
+          <div class="input-group">
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" />
+          </div>
+
+          <div class="input-group">
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter your email" />
+          </div>
+
+          <div class="input-group">
+            <label>Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter phone number" />
+          </div>
+
+          <div class="input-group">
+            <label>Address</label>
+            <input
+              type="text"
+              id="address"
+              placeholder="Enter delivery address"
+            />
+          </div>
+
+          <button class="btn pay-btn" onclick="makePayment()">
+            Pay Now ₹1800
+          </button>
+
+          <!-- Contact Page Back Button -->
+          <a href="contact.html" class="btn back-btn">
+            ← Back to Contact Page
+          </a>
+
+          <div class="success" id="successMsg">
+            ✅ Payment Successful! Thank You For Shopping.
+          </div>
+        </div>
+
+        <div class="summary-box">
+          <h2>Order Summary</h2>
+
+          <div class="order-item">
+            <span>Almonds (1kg)</span>
+            <span>₹800</span>
+          </div>
+
+          <div class="order-item">
+            <span>Cashews (1kg)</span>
+            <span>₹700</span>
+          </div>
+
+          <div class="order-item">
+            <span>Raisins (500g)</span>
+            <span>₹300</span>
+          </div>
+
+          <hr />
+          <br />
+
+          <div class="total">Total: ₹1800</div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function makePayment() {
+        let name = document.getElementById("name").value;
+        let email = document.getElementById("email").value;
+        let phone = document.getElementById("phone").value;
+        let address = document.getElementById("address").value;
+
+        if (name === "" || email === "" || phone === "" || address === "") {
+          alert("Please fill all details!");
+          return;
+        }
+
+        document.getElementById("successMsg").style.display = "block";
+
+        setTimeout(() => {
+          alert("Payment Completed Successfully!");
+        }, 500);
+      }
+    </script>
+  </body>
+</html>

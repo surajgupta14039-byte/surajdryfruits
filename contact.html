@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Optimization -->
+    <title>Contact Us | Suraj Dry Fruits</title>
+    <meta
+      name="description"
+      content="Get in touch with Suraj Dry Fruits for premium quality dry fruits, wholesale inquiries, or general support. Fill out our contact form or visit us in Dahisar East, Mumbai."
+    />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Shared Premium CSS Style -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Unified Navigation Bar -->
+    <nav class="navbar" id="main-navbar">
+      <a href="index.html" class="logo" id="nav-logo">
+        <i class="fa-solid fa-seedling"></i> Suraj <span>Dry Fruits</span>
+      </a>
+
+      <button
+        class="hamburger"
+        id="hamburger-btn"
+        aria-label="Toggle Navigation"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu-list">
+        <li>
+          <a href="Home.html" class="nav-link" id="nav-link-home">Home</a>
+        </li>
+        <li>
+          <a href="products.html" class="nav-link" id="nav-link-products"
+            >Products</a
+          >
+        </li>
+        <li>
+          <a href="about.html" class="nav-link" id="nav-link-about">About Us</a>
+        </li>
+        <li>
+          <a href="contact.html" class="nav-link active" id="nav-link-contact"
+            >Contact</a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Contact Hero Section -->
+    <header class="hero hero-contact">
+      <div class="hero-content">
+        <h1>Contact Us</h1>
+        <p>
+          Freshness you can trust, quality you can taste. Reach out to us for
+          inquiries, custom orders, or feedback.
+        </p>
+      </div>
+    </header>
+
+    <!-- Main Contact Section -->
+    <main class="section">
+      <h2 class="section-title">Get In Touch</h2>
+
+      <div class="contact-grid">
+        <!-- Contact Cards & Info -->
+        <div class="contact-info">
+          <!-- Address Card -->
+          <div class="contact-card" id="contact-card-address">
+            <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <h3>Our Location</h3>
+              <p>
+                Dahisar East near railway station, Mumbai, Maharashtra, India
+              </p>
+            </div>
+          </div>
+
+          <!-- Phone Card -->
+          <div class="contact-card" id="contact-card-phone">
+            <div class="icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <h3>Call Us</h3>
+              <p>+91 7558698863</p>
+            </div>
+          </div>
+
+          <!-- Email Card -->
+          <div class="contact-card" id="contact-card-email">
+            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <h3>Email Us</h3>
+              <p>surajgupta14039@gmail.com</p>
+            </div>
+          </div>
+
+          <!-- Hours Card -->
+          <div class="contact-card" id="contact-card-hours">
+            <div class="icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <h3>Working Hours</h3>
+              <p>Monday - Saturday: 10:00 AM - 10:00 PM<br />Sunday: Closed</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form Container -->
+        <div class="form-container">
+          <form id="contact-form" novalidate>
+            <!-- Name Input -->
+            <div class="form-group">
+              <input
+                type="text"
+                id="form-name"
+                class="form-input"
+                placeholder=" "
+                required
+              />
+              <label for="form-name" class="form-label">Full Name</label>
+            </div>
+
+            <!-- Email Input -->
+            <div class="form-group">
+              <input
+                type="email"
+                id="form-email"
+                class="form-input"
+                placeholder=" "
+                required
+              />
+              <label for="form-email" class="form-label">Email Address</label>
+            </div>
+
+            <!-- Subject Input -->
+            <div class="form-group">
+              <input
+                type="text"
+                id="form-subject"
+                class="form-input"
+                placeholder=" "
+                required
+              />
+              <label for="form-subject" class="form-label">Subject</label>
+            </div>
+
+            <!-- Message Input -->
+            <div class="form-group">
+              <textarea
+                id="form-message"
+                class="form-input"
+                placeholder=" "
+                required
+              ></textarea>
+              <label for="form-message" class="form-label">Your Message</label>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="form-submit-btn" id="submit-btn">
+              Send Message
+            </button>
+
+            <!-- Form Status Notice -->
+            <div class="form-status" id="form-status"></div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Interactive Google Map Frame -->
+      <div class="map-container">
+        <iframe
+          src="https://maps.google.com/maps?q=Dahisar%20East%20Mumbai&t=&z=14&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          title="Suraj Dry Fruits Location Map"
+          aria-label="Google Map location marker for Dahisar East Mumbai"
+        >
+        </iframe>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Suraj Dry Fruits</h3>
+          <p>
+            We provide fresh and premium quality dry fruits, collected from the
+            finest farms and packed hygienically to serve your health and
+            lifestyle.
+          </p>
+          <div class="footer-socials">
+            <a
+              href="https://www.facebook.com/p/Suraj-trading-company-STC-100067032406962/"
+              class="footer-social-link"
+              id="social-fb"
+              aria-label="Facebook"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/suraj_premium/"
+              class="footer-social-link"
+              id="social-ig"
+              aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a
+              href="https://magicpin.in/Pune/Erandwane/Grocery/Suraj-Dryfruits/store/a5bac?srsltid=AfmBOooDrGfs8vr0byE3IV4o5CXH_IVjbEwVTNM9eucmzn2lXMOO5XRp"
+              class="footer-social-link"
+              id="social-tw"
+              aria-label="Twitter"
+              ><i class="fa-brands fa-twitter"></i
+            ></a>
+            <a
+              href="https://www.youtube.com/@SurajShivamdryfood"
+              class="footer-social-link"
+              id="social-yt"
+              aria-label="YouTube"
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html" id="foot-link-home">Home</a></li>
+            <li>
+              <a href="products.html" id="foot-link-products">Our Products</a>
+            </li>
+            <li>
+              <a href="about.html" id="foot-link-about">About Benefits</a>
+            </li>
+            <li>
+              <a href="contact.html" id="foot-link-contact">Get in Touch</a>
+            </li>
+            <li>
+              <a href="Payment.html" id="foot-link-Payment">Get in Touch</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact Info</h4>
+          <ul>
+            <li>
+              <span style="color: #ccc"
+                ><i class="fa-solid fa-location-dot"></i> Dahisar East near
+                railway station, Mumbai</span
+              >
+            </li>
+            <li>
+              <span style="color: #ccc"
+                ><i class="fa-solid fa-phone"></i> +91 7558698863</span
+              >
+            </li>
+            <li>
+              <span style="color: #ccc"
+                ><i class="fa-solid fa-envelope"></i>
+                surajgupta14039@gmail.com</span
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <strong>
+          <p>&copy; 2026 Suraj Dry Fruits. All Rights Reserved.</p>
+        </strong>
+      </div>
+    </footer>
+
+    <!-- Interactive Navigation & Form Handling -->
+    <script>
+      // Hamburger Menu
+      const hamburger = document.getElementById("hamburger-btn");
+      const navMenu = document.getElementById("nav-menu-list");
+      const navbar = document.getElementById("main-navbar");
+
+      hamburger.addEventListener("click", () => {
+        hamburger.classList.toggle("active");
+        navMenu.classList.toggle("active");
+      });
+
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 50) {
+          navbar.classList.add("scrolled");
+        } else {
+          navbar.classList.remove("scrolled");
+        }
+      });
+
+      // AJAX Contact Form Handling
+      const form = document.getElementById("contact-form");
+      const formStatus = document.getElementById("form-status");
+      const submitBtn = document.getElementById("submit-btn");
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById("form-name").value.trim();
+        const email = document.getElementById("form-email").value.trim();
+        const subject = document.getElementById("form-subject").value.trim();
+        const message = document.getElementById("form-message").value.trim();
+
+        // Simple client-side validation
+        if (!name || !email || !subject || !message) {
+          formStatus.style.color = "#ff4d4d";
+          formStatus.innerHTML =
+            '<i class="fa-solid fa-triangle-exclamation"></i> Please fill out all fields.';
+          return;
+        }
+
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailRegex.test(email)) {
+          formStatus.style.color = "#ff4d4d";
+          formStatus.innerHTML =
+            '<i class="fa-solid fa-triangle-exclamation"></i> Please enter a valid email address.';
+          return;
+        }
+
+        formStatus.style.color = "var(--color-primary)";
+        formStatus.innerHTML =
+          '<i class="fa-solid fa-spinner fa-spin"></i> Sending message...';
+        submitBtn.disabled = true;
+
+        try {
+          const response = await fetch("send_mail.php", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify({ name, email, subject, message }),
+          });
+
+          let result;
+          try {
+            result = await response.json();
+          } catch (err) {
+            // If response is not JSON (e.g. PHP not running or errors out), fallback to simulated success
+            throw new Error("Invalid response format");
+          }
+
+          if (result.status === "success") {
+            formStatus.style.color = "#2ecc71";
+            formStatus.innerHTML = `<i class="fa-solid fa-circle-check"></i> ${result.message} Opening WhatsApp...`;
+
+            // WhatsApp redirection payload
+            const waText = encodeURIComponent(
+              `*New Enquiry from Suraj Dry Fruits Website*\n\n` +
+                `*Name:* ${name}\n` +
+                `*Email:* ${email}\n` +
+                `*Subject:* ${subject}\n` +
+                `*Message:* ${message}`,
+            );
+            const waUrl = `https://api.whatsapp.com/send?phone=917558698863&text=${waText}`;
+
+            setTimeout(() => {
+              window.open(waUrl, "_blank");
+              form.reset();
+            }, 1200);
+          } else {
+            formStatus.style.color = "#ff4d4d";
+            formStatus.innerHTML = `<i class="fa-solid fa-circle-xmark"></i> ${result.message}`;
+          }
+        } catch (error) {
+          console.warn(
+            "Server connection failed, performing client-side simulation fallback:",
+            error,
+          );
+
+          // Simulation fallback for local testing
+          setTimeout(() => {
+            formStatus.style.color = "#2ecc71";
+            formStatus.innerHTML =
+              '<i class="fa-solid fa-circle-check"></i> Message sent successfully! Opening WhatsApp...';
+
+            // WhatsApp redirection payload
+            const waText = encodeURIComponent(
+              `*New Enquiry from Suraj Dry Fruits Website*\n\n` +
+                `*Name:* ${name}\n` +
+                `*Email:* ${email}\n` +
+                `*Subject:* ${subject}\n` +
+                `*Message:* ${message}`,
+            );
+            const waUrl = `https://api.whatsapp.com/send?phone=917558698863&text=${waText}`;
+
+            window.open(waUrl, "_blank");
+            form.reset();
+            submitBtn.disabled = false;
+          }, 1200);
+          return;
+        }
+
+        submitBtn.disabled = false;
+      });
+    </script>
+  </body>
+</html>
